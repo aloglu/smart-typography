@@ -1,4 +1,4 @@
-# Smart Typography
+# <img src="icons/icon-32.png" alt="" width="22" height="22"> Smart Typography
 
 Smart Typography is a Firefox and Chromium extension that converts punctuation as you type in text fields, search fields, and editable page regions. Use the toolbar popup to change the global setting or override it for the current site.
 
