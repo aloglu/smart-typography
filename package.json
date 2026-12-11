@@ -1,0 +1,21 @@
+{
+  "name": "smart-typography",
+  "version": "0.1.6",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:firefox": "node scripts/build.mjs firefox",
+    "build:chrome": "node scripts/build.mjs chrome",
+    "package": "node scripts/build.mjs --package",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "webextension-polyfill": "0.12.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1",
+    "fflate": "0.8.2"
+  }
+}

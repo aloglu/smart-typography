@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Typography</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <header>
+    <img class="icon" src="icons/icon-48.png" width="22" height="22" alt="">
+    <h1>Smart Typography</h1>
+  </header>
+  <main>
+    <section class="settings" aria-label="Typography settings">
+      <div class="row">
+        <span>
+          <span class="row-title" id="site-title">Current site</span>
+          <span class="row-detail" id="site-detail">Loading…</span>
+        </span>
+        <label class="switch">
+          <input type="checkbox" role="switch" id="site" aria-labelledby="site-title" aria-describedby="site-detail" disabled>
+          <span class="track" aria-hidden="true"></span>
+        </label>
+      </div>
+      <div class="row">
+        <span>
+          <span class="row-title" id="global-title">Enable globally</span>
+          <span class="row-detail">Applies unless a site has its own setting</span>
+        </span>
+        <label class="switch">
+          <input type="checkbox" role="switch" id="global" aria-labelledby="global-title" disabled>
+          <span class="track" aria-hidden="true"></span>
+        </label>
+      </div>
+    </section>
+    <p class="tip">Type <kbd>&#92;</kbd> before a quote to keep it straight.</p>
+    <p id="status" class="status" role="status" hidden></p>
+  </main>
+</body>
+</html>
